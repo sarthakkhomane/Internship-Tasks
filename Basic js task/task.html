@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function checkAge(age){
+            if(age < 18){
+                document.write(`<h2>Person with age <b>${age}</b> is not eligible to vote</h2>`)
+            }
+            else{
+                document.write(`<h2>Person with age <b>${age}</b> is eligible to vote</h2>`)
+            }
+        }
+        function checkPass(marks){
+            if(marks >= 90){
+                document.write(`<h2><b>Distinction</b></h2>`)
+            }
+            else if(marks >= 75){
+                document.write(`<h2><b>First Class</b></h2>`)
+            }
+            else if(marks >= 65){
+                document.write(`<h2><b>Second Class</b></h2>`)
+            }
+            else if(marks >= 55){
+                document.write(`<h2><b>Fair</b></h2>`)
+            }
+            else{
+                document.write(`<h2><b>Fail....!</b></h2>`)
+            }
+        }
+        function checkGreater(num1, num2, num3){
+            if(num1 > num2){
+                if(num1 > num3){
+                    document.write(`<h2><b>${num1} is greater number</b></h2>`)
+                }
+                else{
+                    document.write(`<h2><b>${num3} is greater number</b></h2>`)
+                }
+            }
+            else{
+                if(num2 > num3){
+                    document.write(`<h2><b>${num2} is greater number</b></h2>`)
+                }
+                else{
+                    document.write(`<h2><b>${num3} is greater number</b></h2>`)
+                }
+            }
+        }
+        function checkChar(char){
+            document.write(`<h2>Character <b>'${char}'</b> is vowel : ${/[aeio]/g.test(char)}</h2>`)
+        }
+        function checkYear(year){
+            if((year % 4 === 0 && year % 100 != 0) || year % 400 === 0){
+                document.write(`<h2><b>${Year}</b> is leap year</h2>`)
+            }
+            else{
+                document.write(`<h2><b>${Year}</b> is not leap year</h2>`)
+            }
+        }
+        function checkAgeGroup(age){
+            if(age >= 60 && age < 100){
+                document.write(`<h2>Senior</h2>`)
+            }
+            else if(age >= 20){
+                document.write(`<h2>Adult</h2>`)
+            }
+            else if(age >= 13){
+                document.write(`<h2>Teen</h2>`)
+            }
+            else if(age >= 1 ){
+                document.write(`<h2>Child</h2>`)
+            }
+            else{
+                alert(`Invalid age`)
+            }
+        }
+        function checkCredentials(username, pass){
+            const Username = 'sarthakhomane'
+            const Pass = '123arth'
+
+            if(username === Username){
+                if(pass === Pass){
+                    alert(`Login successfull`)
+                }
+                else{
+                    alert(`Invalid credentials - Password`)
+                }
+            }
+            else{
+                    alert(`Invalid credentials - Username`)
+            }
+        }
+    </script>
+</body>
+</html>

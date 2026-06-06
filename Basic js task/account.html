@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let balance = 5000;
+        var choice;
+        do
+        {
+            choice = prompt("Enter your choice : \n 1.Check Balance\n2.Withdraw\n3.Deposit\n4.Exit")
+            switch(choice)
+            {
+                case '1':
+                    check_balance(balance);
+                    break;
+                case '2':
+                    balance = withdraw(balance);
+                    break;
+                case '3':
+                    balance = deposit(balance);
+                    break;
+                case '4':
+                    document.write(`<h1>Thank you for choosing us</h1>`)
+            }
+        }while(choice != '4')
+
+        function check_balance(balance)
+        {
+            document.write(`<h2>Your balance : ${balance}</h2>`);
+        }
+
+        function withdraw(balance)
+        {
+            let amount = Number(prompt("Enter amount to be withdraw : "))
+            if(amount <= balance)
+        {
+            balance = balance - amount;
+            alert("Amount successfully withdrawled")
+            document.write(`<h2>Amount after withdrawl : ${balance}</h2>`)
+            return balance;
+        }
+        else 
+        {
+            alert(`Insufficient balance`)
+            return balance;
+        }
+        }
+
+        function deposit(balance)
+        {
+            amount = Number(prompt("Enter amount to be deposite : "))
+            balance = amount + balance
+            document.write(`<h2>Amount successfully deposited, balance : ${balance}</h2>`)
+            return balance;
+        }
+    </script>
+</body>
+</html>
